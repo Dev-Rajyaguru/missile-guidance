@@ -33,7 +33,7 @@ A 3DOF MATLAB simulation implementing terminal guidance laws that control both t
 
 | Trajectory Comparison (ITCG vs PNG) | 4-Missile Salvo Attack (ITCG) |
 | :---: | :---: |
-| <img src="figures/trajectory_comparison.png" width="400"> | <img src="figures/salvo_attack.png" width="400"> |
+| <img src="figures/ITCG vs PNG.png" width="400"> | <img src="figures/ITCG vs PNG Salvo.png" width="400"> |
 | *Figure 1: Trajectory comparison showing the curved path of ITCG to delay impact.* | *Figure 2: Synchronized 4-missile impact achieved via ITCG.* |
 
 ## Documentation & References
